@@ -18,17 +18,17 @@
 
 ## Forensics
 
-- [Bears](forensics/bears/writeup.md) — 20 pts
+- [Bears](forensics/bears/writeup.md)
 
 ## Intro
 
 - [Brunner Mifflin - Complaint Box](intro/brunner-mifflin-complaint-box/writeup.md)
-- [Company Intranet](intro/company-intranet/writeup.md) — 15 pts
-- [Corporate Hotline](intro/corporate-hotline/writeup.md) — 15 pts
+- [Company Intranet](intro/company-intranet/writeup.md)
+- [Corporate Hotline](intro/corporate-hotline/writeup.md)
 
 ## OSINT
 
-- [Business Trip](osint/business-trip/writeup.md) — 25 pts
+- [Business Trip](osint/business-trip/writeup.md)
 - [Unknown Artist](osint/unknown-artist/writeup.md) (upsolve)
 
 ## Event
