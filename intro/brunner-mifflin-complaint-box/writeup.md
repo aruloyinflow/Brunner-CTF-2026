@@ -36,7 +36,8 @@ I then checked the Response tab of the Complaint request. It held the full JSON 
 included the flag:
  {"message": "Toby successfully archived the complaint from rrr about rrr under his
  desk",
-  "flag": "brunner{C0mpla1nt_f1led}"}
+ **"flag": "brunner{C0mpla1nt_f1led}"}**
+ 
 ![The confirmation message, the Complaint request and the flag in its response, boxed in red.](figure-1.png)
 
 *The confirmation message, the Complaint request and the flag in its response, boxed in red.*
@@ -47,8 +48,7 @@ included the flag:
 ## Getting the Flag
 The response gave the flag with its wrapper, so it could be submitted as it was.
 
-Flag:
-brunner{C0mpla1nt_f1led}
+Flag:```brunner{C0mpla1nt_f1led}```
 
 ## Takeaways
 • Look at the server’s response, not just what the page displays.
