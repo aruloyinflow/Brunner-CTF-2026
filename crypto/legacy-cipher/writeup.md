@@ -47,9 +47,7 @@ dCode’s ROT Cipher decoder gives the same text, listed as +3 on the A–Z alph
 ## Getting the Flag
 The decrypted text was already in the flag format.
 
-Flag:
-
-brunner{caesar_cipher_is_easy}
+Flag:```brunner{caesar_cipher_is_easy}```
 
 ## Takeaways
 • Challenge names and descriptions often name the cipher.
