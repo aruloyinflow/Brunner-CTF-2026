@@ -11,6 +11,8 @@ Many BrunnerCTF challenges are instanced: a button starts a copy that is only av
 team, and it gives either a website link or a connection string. In this task, Corporate has a hotline
 we can connect to with ncat to see what it has to say.
 Flag format: brunner{...}, where the dots are replaced by the hidden text.
+
+
 ![The challenge page, with the task and connection command boxed in red.](figure-1.png)
 
 *The challenge page, with the task and connection command boxed in red.*
@@ -33,6 +35,8 @@ I started the challenge and connected to it from my Linux terminal:
 The hotline offered three options. Option 1 (Sales) and option 2 (IT Helpdesk) returned only short
 messages. I reconnected and chose option 3, important corporate information, which printed the
 flag.
+
+
 ![The three attempts, with the last connection and option 3 boxed in red.](figure-2.png)
 
 *The three attempts, with the last connection and option 3 boxed in red.*
@@ -40,8 +44,7 @@ flag.
 ## Getting the Flag
 The hotline printed the flag with its wrapper, so it could be submitted as it was.
 
-Flag:
-brunner{your_call_is_very_important_to_us}
+Flag:```brunner{your_call_is_very_important_to_us}```
 
 ## Takeaways
 • Try every menu option before assuming there is nothing to find.
