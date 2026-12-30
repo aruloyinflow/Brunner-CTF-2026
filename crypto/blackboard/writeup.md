@@ -49,9 +49,7 @@ in order, followed by the final K. Decrypting them gave:
 I split the result into words, changed it to lowercase and joined the words with underscores,
 following the flag format.
 
-Flag:
-
-brunner{no_shit_sherlock}
+Flag:```brunner{no_shit_sherlock}```
 
 ## Takeaways
 • Unusual drawings in a crypto challenge often point to a symbol substitution cipher.
