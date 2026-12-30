@@ -13,6 +13,7 @@ onboarding task is to join the intranet, a Discord server, and find the flag. Th
 that no support ticket is needed, as the flag is out in the open.
 
 Flag format: brunner{...}, where the dots are replaced by the hidden text.
+
 ![The challenge page, with the task, link and note boxed in red.](figure-1.png)
 
 *The challenge page, with the task, link and note boxed in red.*
@@ -31,6 +32,8 @@ Tools used: Discord.
 ## Methodology
 I joined the Discord group through the invite link and looked through the channels for a while. I
 found the flag in the announcement channel, at the end of an announcement.
+
+
 ![The announcement channel, with its name and the flag boxed in red.](figure-2.png)
 
 *The announcement channel, with its name and the flag boxed in red.*
@@ -38,8 +41,7 @@ found the flag in the announcement channel, at the end of an announcement.
 ## Getting the Flag
 The flag was posted with its wrapper, so it could be submitted as it was.
 
-Flag:
-brunner{this_could_have_been_an_email}
+Flag:```brunner{this_could_have_been_an_email}```
 
 ## Takeaways
 • Read announcements to the end, since details can sit below the main text.
