@@ -16,6 +16,8 @@ We get a zip file and this description:
 
 Flag format: the deciphered words in lowercase, joined with underscores and wrapped in
 brunner{}. For example, "arthur is gone" becomes brunner{arthur_is_gone}.
+
+
 ![The challenge page, with the description boxed in red.](figure-1.png)
 
 *The challenge page, with the description boxed in red.*
