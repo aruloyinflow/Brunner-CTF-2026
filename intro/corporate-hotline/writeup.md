@@ -30,7 +30,7 @@ Tools used: Linux terminal, ncat.
 
 ## Methodology
 I started the challenge and connected to it from my Linux terminal:
- ncat --ssl corporate-hotline-fbfb67abbb886607-global.challs.brunnerne.xyz 1337
+ ```ncat --ssl corporate-hotline-fbfb67abbb886607-global.challs.brunnerne.xyz 1337```
 
 The hotline offered three options. Option 1 (Sales) and option 2 (IT Helpdesk) returned only short
 messages. I reconnected and chose option 3, important corporate information, which printed the
