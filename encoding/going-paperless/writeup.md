@@ -14,6 +14,8 @@ numbers before printing. This is what came out:
   110 119 97 115 104 105 110 103 125
 
 Flag format: brunner{...}.
+
+
 ![The challenge page, with the numbers boxed in red.](figure-1.png)
 
 *The challenge page, with the numbers boxed in red.*
