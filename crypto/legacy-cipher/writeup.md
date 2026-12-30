@@ -15,6 +15,8 @@ We get this description and a line of ciphertext:
   euxqqhu{fdhvdu_flskhu_lv_hdvb}
 
 Flag format: brunner{...}.
+
+
 ![The challenge page, with the ciphertext boxed in red.](figure-1.png)
 
 *The challenge page, with the ciphertext boxed in red.*
