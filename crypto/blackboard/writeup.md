@@ -44,6 +44,7 @@ Tools used: Google, dCode (dcode.fr).
 I opened the Dancing Men Cipher decoder on dcode.fr and entered the figures from the blackboard
 in order, followed by the final K. Decrypting them gave:
   NOSHITSHERLOCK
+  
 ![The dCode decoder, with the result boxed in red.](figure-3.png)
 
 *The dCode decoder, with the result boxed in red.*
