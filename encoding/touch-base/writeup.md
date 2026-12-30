@@ -2,7 +2,7 @@
 
 **Category:** Encoding · **Author:** Quack
 
-**Provided:** The Base64 string   YnJ1bm5lcnt0MHVjaDFuZ19iNHMzNjRfMTVfaDMxMTRfYjQ1M2Q
+**Provided:** The Base64 string   **YnJ1bm5lcnt0MHVjaDFuZ19iNHMzNjRfMTVfaDMxMTRfYjQ1M2Q==**
 
 **Goal:** Decode the provided message to recover the flag
 
@@ -12,14 +12,15 @@ Management has published a new mandate proclaiming that all communication must n
 updated encoding protocol for touching base. The most recent message received was the following
 string:
 
-YnJ1bm5lcnt0MHVjaDFuZ19iNHMzNjRfMTVfaDMxMTRfYjQ1M2QhfQ==
+**YnJ1bm5lcnt0MHVjaDFuZ19iNHMzNjRfMTVfaDMxMTRfYjQ1M2QhfQ==**
 
 I heard rumours from my colleagues about some sort of CyberChef being the new Head of
 Communications behind the new mandate. Flag format: brunner{...} .
 
-Touch Base – CTF Writeup                                                                    Page 1 of 3
+![screenshot](figure-1.png)
 
-Figure 1 – The challenge page showing the description and the encoded string.
+
+*Figure 1 – The challenge page showing the description and the encoded string.*
 
 ## Analysing the Challenge
 
@@ -39,17 +40,17 @@ Even though this challenge could have been solved using CyberChef, I prefer usin
 r ). After identifying the encoding as Base64, I pasted the entire string into the Base64 Decoder using
 the standard RFC 4648 mode. The decoder immediately returned the plaintext flag.
 
-Touch Base – CTF Writeup                                                                            Page 2 of 3
 
-Figure 2 – The dCode Base64 decoder returning the decoded flag.
+![screenshot](figure-2.png)
+
+
+*Figure 2 – The dCode Base64 decoder returning the decoded flag.*
 
 ## Getting the Flag
 
 The decoded output matched the required flag format directly.
 
-Flag:
-
-brunner{t0uch1ng_b4s364_15_h3114_b453d!}
+Flag:```brunner{t0uch1ng_b4s364_15_h3114_b453d!}```
 
 ## Takeaways
 
@@ -61,10 +62,3 @@ Encoding is not encryption—no secret key is required to reverse Base64 back to
 Challenge titles and phrasing (like Touch Base) frequently hint at the exact encoding or cipher
 needed.
 
-Touch Base – CTF Writeup                                                                      Page 3 of 3
-
-## Screenshots
-
-![screenshot](figure-1.png)
-
-![screenshot](figure-2.png)
