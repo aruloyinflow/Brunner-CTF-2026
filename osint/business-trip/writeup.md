@@ -12,6 +12,8 @@ major supplier, but the employee went skiing on company time instead. The task i
 mountain in the picture they brought back.
 Flag format: brunner{}, wrapped around the mountain’s name without “Mount” or “Mt.”. For
 example, Mount Fuji would be written as brunner{fuji}.
+
+
 ![The challenge page, with the task, flag format and file boxed in red.](figure-1.png)
 
 *The challenge page, with the task, flag format and file boxed in red.*
@@ -25,6 +27,8 @@ Key observations:
 area.
 
 • Path: photo, then reverse image search, then mountain name.
+
+
 ![The provided photo, with the prominent peak boxed in red.](figure-2.png)
 
 *The provided photo, with the prominent peak boxed in red.*
@@ -37,6 +41,8 @@ taken from the summit area of Mount Lagazuoi in the Dolomites of northern Italy,
 d’Ampezzo.
 The same result names the large peak on the left as Tofana di Rozes. The accepted answer was
 the viewpoint, Lagazuoi.
+
+
 ![The search result, with both mountain names boxed in red.](figure-3.png)
 
 *The search result, with both mountain names boxed in red.*
@@ -44,8 +50,7 @@ the viewpoint, Lagazuoi.
 ## Getting the Flag
 Dropping “Mount” and wrapping the name in lowercase gave the flag.
 
-Flag:
-brunner{lagazuoi}
+Flag:```brunner{lagazuoi}```
 
 ## Takeaways
 • Reverse image search works well on landscapes with a distinctive skyline.
