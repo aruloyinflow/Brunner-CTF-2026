@@ -24,6 +24,7 @@ brunner{}. For example, "arthur is gone" becomes brunner{arthur_is_gone}.
 
 ## Analysing the Challenge
 After downloading and opening the zip file, I found this image:
+
 ![The blackboard from the zip file.](figure-2.png)
 
 *The blackboard from the zip file.*
