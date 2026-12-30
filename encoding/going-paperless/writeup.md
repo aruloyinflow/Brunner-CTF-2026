@@ -32,6 +32,7 @@ Key observations:
 • Flag shape: the sequence starts with 98 (b) and includes 123 ({) and ends with 125 (}).
 
 Tools used: the provided ASCII table, dCode (dcode.fr).
+
 ![The ASCII table given with the challenge.](figure-2.png)
 
 *The ASCII table given with the challenge.*
@@ -39,16 +40,15 @@ Tools used: the provided ASCII table, dCode (dcode.fr).
 ## Methodology
 I entered the whole number sequence into the ASCII Code converter on dCode. It read the
 numbers as decimal ASCII values and showed the text straight away.
-![The dCode ASCII converter, with the decoded text boxed in red.](figure-3.png)
+
+![The dCode ASCII converter, with the decoded text boxed in red.](figure-4.png)
 
 *The dCode ASCII converter, with the decoded text boxed in red.*
 
 ## Getting the Flag
 The decoded text was already in the flag format.
 
-Flag:
-
-brunner{ascii_greenwashing}
+Flag:```brunner{ascii_greenwashing}```
 
 ## Takeaways
 • Numbers in the range of printable characters are a strong sign of ASCII.
@@ -57,6 +57,4 @@ brunner{ascii_greenwashing}
 
 • Knowing a few values, such as 97 for a and 123 for {, helps to spot flags quickly.
 
-## Screenshots
 
-![screenshot](figure-4.png)
